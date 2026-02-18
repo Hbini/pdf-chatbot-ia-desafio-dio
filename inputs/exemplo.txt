@@ -1,0 +1,42 @@
+# Exemplo de Documento para Chatbot com PDF
+
+## Inteligncia Artificial e Machine Learning
+
+A Inteligência Artificial (IA) é uma rea da Ciência da Computação que se concentra em criar sistemas capazes de executar tarefas que normalmente requerem inteligência humana. 
+
+### Tipos de Inteligência Artificial
+
+1. **IA Fraca** - Sistemas projetados para realizar tarefas específicas sem compreender o significado de seus processos. Exemplo: chatbots, recomendadores de produtos.
+
+2. **IA Forte** - Sistemas com capacidade de entender, aprender e aplicar conhecimento a diferentes domínios. Ainda é principalmente teórica.
+
+### Machine Learning
+
+Machine Learning é um subcampo da IA que se concentra em permitir que computadores aprendam com dados sem serem programados explicitamente para cada situação.
+
+#### Algoritmos Comuns
+
+- **Regrão Linear**: Prediz valores contínuos
+- **Classificação**: Categoriza dados em grupos
+- **Clustering**: Agrupa dados similares
+- **Redes Neurais**: Simula o funcionamento do cérebro humano
+
+### Aplicações Práticas
+
+1. Recomendação de conteúdo em plataformas de streaming
+2. Diagnóstico médico através de análise de imagens
+3. Carros autônomos
+4. Processamento de Linguagem Natural (NLP)
+5. Sistemas de reconhecimento facial
+
+### Desafios Atuais
+
+- Viés algorítmico
+- Falta de dados de qualidade
+- Interpretabilidade de modelos
+- Questões éticas e privacidade
+- Recursos computacionais necesários
+
+## Concluso
+
+A IA e o Machine Learning são transformadores de indústrias, revolucionando como processamos informações e tomamos decisões. Continuaremos vendo avanços significativos nos próximos anos.
